@@ -1,0 +1,109 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d91293a2047b38547b6bfbe445eaf8e0, type: 3}
+  m_Name: VehicleConfig
+  m_EditorClassIdentifier: Assembly-CSharp::StuntGame.VehicleConfig
+  mass: 1200
+  centerOfMass: {x: 0, y: -0.45, z: 0}
+  linearDamping: 0
+  angularDragGrounded: 0.8
+  angularDragAir: 1.6
+  maxSpeed: 78
+  maxReverseSpeed: 16
+  maxAcceleration: 62
+  throttleRiseRate: 200
+  accelerationCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0.5
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.35
+      value: 0.85
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.75
+      value: 0.6
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 0.02
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  brakeDeceleration: 32
+  reverseAcceleration: 10
+  rollingDrag: 0.05
+  aeroDrag: 0
+  extraGravity: 6
+  maxSteerAngleLowSpeed: 30
+  maxSteerAngleHighSpeed: 12
+  steerAngleSpeed: 60
+  steerAngleSlew: 260
+  lateralGrip: 4
+  maxTireAccel: 16
+  maxDriveAccelPerWheel: 48
+  frontDriftGrip: 3.6
+  rearDriftGrip: 1.2
+  exitGrip: 4.4
+  yawDamping: 9
+  maxYawRate: 2.6
+  driftExitRedirect: 0.35
+  driftMinSpeed: 3
+  downforceCoefficient: 0
+  restLength: 0.95
+  travel: 0.25
+  springStiffness: 28000
+  damperStrength: 4200
+  wheelRadius: 0.42
+  airPitchTorque: 0
+  airRollTorque: 1.8
+  airYawTorque: 1.1
+  airSteerResponse: 4.5
+  airSteerReturn: 7
+  airLevelStrength: 2.4
+  maxAirYawRate: 1.2
+  maxAirTiltRate: 1.5
+  maxAirAngularSpeed: 2
+  landingAlignmentThreshold: 0.72
+  landingPenaltyMin: 0.5
+  upsideDownSeconds: 1.5
+  fallLimitY: -100000
+  boostMaxFuel: 100
+  boostDrainPerSecond: 34
+  boostRegenPerSecond: 6
+  boostForce: 42
+  boostSpeedCap: 92
+  boostRampRecharge: 35

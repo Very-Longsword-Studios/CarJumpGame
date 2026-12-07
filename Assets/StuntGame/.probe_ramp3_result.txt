@@ -1,0 +1,163 @@
+Ramp 3 - Big Air pos=(28.00, 0.23, 638.00) rot=(0.0, 0.0, 0.0) scale=(1.00, 1.00, 1.00) mesh
+Run To Big Air pos=(0.00, 0.08, 560.00) rot=(0.0, 0.0, 0.0) scale=(120.00, 0.30, 120.00) box=(1.00, 1.00, 1.00)
+Big Air Platform pos=(28.00, 9.80, 926.00) rot=(0.0, 0.0, 0.0) scale=(76.00, 1.00, 150.00) box=(1.00, 1.00, 1.00)
+Step Up Return pos=(-28.00, 0.23, 477.00) rot=(0.0, 180.0, 0.0) scale=(1.00, 1.00, 1.00) mesh
+Run To Step Up pos=(0.00, 0.08, 127.50) rot=(0.0, 0.0, 0.0) scale=(120.00, 0.30, 105.00) box=(1.00, 1.00, 1.00)
+Step Up Platform pos=(-28.00, 4.00, 394.00) rot=(0.0, 0.0, 0.0) scale=(72.00, 1.00, 120.00) box=(1.00, 1.00, 1.00)
+NEAR590 Run To Big Air layer=8 p=(0.00, 0.23, 590.00) type=BoxCollider
+NEAR590 Ramp 9 Return layer=8 p=(0.00, 0.50, 590.00) type=MeshCollider
+NEAR590 Ramp 8 - Launch layer=8 p=(0.00, 0.50, 590.00) type=MeshCollider
+NEAR590 Ramp 7 Return layer=8 p=(0.00, 0.50, 590.00) type=MeshCollider
+NEAR590 Ramp 1 - Warm Up layer=8 p=(0.00, 0.50, 590.00) type=MeshCollider
+NEAR590 Side Send Return layer=8 p=(0.00, 0.50, 590.00) type=MeshCollider
+NEAR590 Ramp 7 - Rise layer=8 p=(0.00, 0.50, 590.00) type=MeshCollider
+NEAR590 Ramp 2 - Step Up layer=8 p=(0.00, 0.50, 590.00) type=MeshCollider
+NEAR590 Ramp 6 - Turn Up layer=8 p=(0.00, 0.50, 590.00) type=MeshCollider
+NEAR590 Ramp 4 - Side Send layer=8 p=(0.00, 0.50, 590.00) type=MeshCollider
+NEAR590 Ramp 5 - Final Send layer=8 p=(0.00, 0.50, 590.00) type=MeshCollider
+NEAR590 Warm Up Return layer=8 p=(0.00, 0.50, 590.00) type=MeshCollider
+NEAR590 Ramp 8 Return layer=8 p=(0.00, 0.50, 590.00) type=MeshCollider
+NEAR590 Final Return layer=8 p=(0.00, 0.50, 590.00) type=MeshCollider
+NEAR590 Step Up Return layer=8 p=(0.00, 0.50, 590.00) type=MeshCollider
+NEAR590 Big Air Return layer=8 p=(0.00, 0.50, 590.00) type=MeshCollider
+NEAR590 Ramp 3 - Big Air layer=8 p=(0.00, 0.50, 590.00) type=MeshCollider
+NEAR590 Ramp 6 Return layer=8 p=(0.00, 0.50, 590.00) type=MeshCollider
+NEAR590 Ramp 9 - Final Rise layer=8 p=(0.00, 0.50, 590.00) type=MeshCollider
+NEAR620 Run To Big Air layer=8 p=(28.00, 0.23, 620.00) type=BoxCollider bounds=Center: (0.00, 0.08, 560.00), Extents: (60.00, 0.15, 60.00)
+NEAR620 Ramp 9 Return layer=8 p=(28.00, 0.50, 620.00) type=MeshCollider bounds=Center: (2361.00, 8.09, 2300.00), Extents: (30.00, 7.92, 15.00)
+  shared=Ramp 9 Return Mesh verts=68 convex=False
+NEAR620 Ramp 8 - Launch layer=8 p=(28.00, 0.50, 620.00) type=MeshCollider bounds=Center: (1378.00, 8.20, 2300.00), Extents: (18.00, 8.03, 15.00)
+  shared=Ramp 8 - Launch Mesh verts=68 convex=False
+NEAR620 Ramp 7 Return layer=8 p=(28.00, 0.50, 620.00) type=MeshCollider bounds=Center: (1209.00, 6.09, 2300.00), Extents: (30.00, 5.92, 17.00)
+  shared=Ramp 7 Return Mesh verts=68 convex=False
+NEAR620 Ramp 1 - Warm Up layer=8 p=(28.00, 0.50, 620.00) type=MeshCollider bounds=Center: (0.00, 1.95, -145.00), Extents: (14.00, 1.78, 15.00)
+  shared=Ramp 1 - Warm Up Mesh verts=68 convex=False
+NEAR620 Side Send Return layer=8 p=(28.00, 0.50, 620.00) type=MeshCollider bounds=Center: (-23.00, 2.59, 1405.00), Extents: (19.00, 2.42, 23.00)
+  shared=Side Send Return Mesh verts=68 convex=False
+NEAR620 Ramp 7 - Rise layer=8 p=(28.00, 0.50, 620.00) type=MeshCollider bounds=Center: (818.00, 7.20, 2300.00), Extents: (18.00, 7.03, 16.00)
+  shared=Ramp 7 - Rise Mesh verts=68 convex=False
+NEAR620 Ramp 2 - Step Up layer=8 p=(28.00, 0.50, 620.00) type=MeshCollider bounds=Center: (-28.00, 3.20, 196.00), Extents: (20.00, 3.03, 16.00)
+  shared=Ramp 2 - Step Up Mesh verts=68 convex=False
+NEAR620 Ramp 6 - Turn Up layer=8 p=(28.00, 0.50, 620.00) type=MeshCollider bounds=Center: (278.00, 6.20, 2300.00), Extents: (18.00, 6.03, 17.00)
+  shared=Ramp 6 - Turn Up Mesh verts=68 convex=False
+NEAR620 Ramp 4 - Side Send layer=8 p=(28.00, 0.50, 620.00) type=MeshCollider bounds=Center: (0.00, 3.45, 1095.00), Extents: (21.46, 3.28, 17.01)
+  shared=Ramp 4 - Side Send Mesh verts=68 convex=False
+NEAR620 Ramp 5 - Final Send layer=8 p=(28.00, 0.50, 620.00) type=MeshCollider bounds=Center: (-23.00, 5.20, 1552.00), Extents: (26.00, 5.03, 22.00)
+  shared=Ramp 5 - Final Send Mesh verts=68 convex=False
+NEAR620 Warm Up Return layer=8 p=(28.00, 0.50, 620.00) type=MeshCollider bounds=Center: (0.00, 0.84, 60.00), Extents: (15.00, 0.67, 15.00)
+  shared=Warm Up Return Mesh verts=68 convex=False
+NEAR620 Ramp 8 Return layer=8 p=(28.00, 0.50, 620.00) type=MeshCollider bounds=Center: (1782.00, 7.09, 2300.00), Extents: (30.00, 6.92, 16.00)
+  shared=Ramp 8 Return Mesh verts=68 convex=False
+NEAR620 Final Return layer=8 p=(28.00, 0.50, 620.00) type=MeshCollider bounds=Center: (-23.00, 4.09, 1889.50), Extents: (20.00, 3.92, 27.50)
+  shared=Final Return Mesh verts=68 convex=False
+NEAR620 Step Up Return layer=8 p=(28.00, 0.50, 620.00) type=MeshCollider bounds=Center: (-28.00, 2.34, 477.00), Extents: (18.00, 2.17, 23.00)
+  shared=Step Up Return Mesh verts=68 convex=False
+NEAR620 Big Air Return layer=8 p=(28.00, 0.50, 620.00) type=MeshCollider bounds=Center: (28.00, 5.24, 1026.00), Extents: (19.00, 5.07, 25.00)
+  shared=Big Air Return Mesh verts=68 convex=False
+NEAR620 Ramp 3 - Big Air layer=8 p=(28.00, 0.50, 620.00) type=MeshCollider bounds=Center: (28.00, 6.20, 638.00), Extents: (22.00, 6.03, 18.00)
+  shared=Ramp 3 - Big Air Mesh verts=68 convex=False
+NEAR620 Ramp 6 Return layer=8 p=(28.00, 0.50, 620.00) type=MeshCollider bounds=Center: (654.00, 5.09, 2300.00), Extents: (30.00, 4.92, 18.00)
+  shared=Ramp 6 Return Mesh verts=68 convex=False
+NEAR620 Ramp 9 - Final Rise layer=8 p=(28.00, 0.50, 620.00) type=MeshCollider bounds=Center: (1948.00, 9.20, 2300.00), Extents: (18.00, 9.03, 14.00)
+  shared=Ramp 9 - Final Rise Mesh verts=68 convex=False
+t0 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t25 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t50 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t51 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t52 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t53 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t54 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t55 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t56 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t57 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t58 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t59 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t60 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t61 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t62 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t63 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t64 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t65 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t66 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t67 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t68 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t69 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t70 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t71 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t72 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t73 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t74 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t75 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t76 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t77 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t78 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t79 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t80 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t81 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t82 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t83 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t84 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t85 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t86 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t87 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t88 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t89 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t90 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t91 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t92 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t93 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t94 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t95 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t96 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t97 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t98 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t99 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t100 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t101 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t102 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t103 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t104 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t105 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t106 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t107 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t108 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t109 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t110 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t111 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t112 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t113 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t114 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t115 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t116 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t117 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t118 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t119 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t125 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t150 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t175 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t200 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t225 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t250 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t275 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t300 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t325 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t350 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t375 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t400 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t425 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t450 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+t475 p=(28.00, 0.31, 560.00) v=(0.00, 0.00, 0.00) spd=0.0 g=4 fwdSpd=0.0 thr=1.0
+minSpd=0.0 maxSpd=0.0 end=(28.00, 0.31, 560.00)
+x0 t0 p=(0.00, 0.31, 560.00) spd=0.0 g=4 thr=1.0
+x0 t25 p=(0.00, 0.31, 560.00) spd=0.0 g=4 thr=1.0
+x0 t50 p=(0.00, 0.31, 560.00) spd=0.0 g=4 thr=1.0
+x0 t75 p=(0.00, 0.31, 560.00) spd=0.0 g=4 thr=1.0
+x0 t100 p=(0.00, 0.31, 560.00) spd=0.0 g=4 thr=1.0
+x0 t125 p=(0.00, 0.31, 560.00) spd=0.0 g=4 thr=1.0
+x0 t150 p=(0.00, 0.31, 560.00) spd=0.0 g=4 thr=1.0
+x0 t175 p=(0.00, 0.31, 560.00) spd=0.0 g=4 thr=1.0
+x0 t200 p=(0.00, 0.31, 560.00) spd=0.0 g=4 thr=1.0
+x0 t225 p=(0.00, 0.31, 560.00) spd=0.0 g=4 thr=1.0
+x0 t250 p=(0.00, 0.31, 560.00) spd=0.0 g=4 thr=1.0
+x0 t275 p=(0.00, 0.31, 560.00) spd=0.0 g=4 thr=1.0
+x0 end=(0.00, 0.31, 560.00) spd=0.0
